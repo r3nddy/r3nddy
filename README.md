@@ -58,4 +58,16 @@ const Rendy = {
   </picture>
 </p>
 
+<!-- Dynamic GPU Telemetry Art -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/r3nddy/r3nddy/output-art/art-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/r3nddy/r3nddy/output-art/art-light.svg">
+    <img alt="Dynamic GPU telemetry art"
+      src="https://raw.githubusercontent.com/r3nddy/r3nddy/output-art/art-dark.svg">
+  </picture>
+</p>
+
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" height="4" />
